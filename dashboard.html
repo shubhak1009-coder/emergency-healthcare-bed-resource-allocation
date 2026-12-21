@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="2">
+  <title>Hospital Bed Allocation Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Hospital Bed Allocation Dashboard</h1>
+    <p>Live status synced from hospital_data.dat (auto-updates every 2s)</p>
+  </header>
+  <section class="container">
+    <h2>Connected Hospitals &amp; Health Centres (8 Registered)</h2>
+    <div class="card-grid">
+      <div class="card">
+        <span class="type-tag">Multi-Specialty</span>
+        <h3>Yashwantrao Chavan Memorial Hospital</h3>
+        <div class="stats">
+          <div><strong>0</strong><span>ICU Beds</span></div>
+          <div><strong>10</strong><span>General</span></div>
+          <div><strong>0</strong><span>Observ.</span></div>
+        </div>
+        <p class="equip">Oxygen: 11 | Ventilators: 0</p>
+      </div>
+      <div class="card">
+        <span class="type-tag">District Hosp</span>
+        <h3>Sant Tukaram Nagar (Pimpri)</h3>
+        <div class="stats">
+          <div><strong>2</strong><span>ICU Beds</span></div>
+          <div><strong>15</strong><span>General</span></div>
+          <div><strong>5</strong><span>Observ.</span></div>
+        </div>
+        <p class="equip">Oxygen: 12 | Ventilators: 2</p>
+      </div>
+      <div class="card">
+        <span class="type-tag">CHC</span>
+        <h3>Dr. D. Y. Patil Hospital</h3>
+        <div class="stats">
+          <div><strong>8</strong><span>ICU Beds</span></div>
+          <div><strong>12</strong><span>General</span></div>
+          <div><strong>10</strong><span>Observ.</span></div>
+        </div>
+        <p class="equip">Oxygen: 8 | Ventilators: 0</p>
+      </div>
+      <div class="card">
+        <span class="type-tag">PHC / Clinic</span>
+        <h3>Relief Camp Clinic</h3>
+        <div class="stats">
+          <div><strong>0</strong><span>ICU Beds</span></div>
+          <div><strong>0</strong><span>General</span></div>
+          <div><strong>20</strong><span>Observ.</span></div>
+        </div>
+        <p class="equip">Oxygen: 3 | Ventilators: 0</p>
+      </div>
+      <div class="card">
+        <span class="type-tag">Multi-Specialty</span>
+        <h3>Sterling Multispeciality Hospital</h3>
+        <div class="stats">
+          <div><strong>12</strong><span>ICU Beds</span></div>
+          <div><strong>10</strong><span>General</span></div>
+          <div><strong>8</strong><span>Observ.</span></div>
+        </div>
+        <p class="equip">Oxygen: 5 | Ventilators: 1</p>
+      </div>
+      <div class="card">
+        <span class="type-tag">Civic Secondary Hospital</span>
+        <h3>PCMC Bhosari Hospital, Bhosari</h3>
+        <div class="stats">
+          <div><strong>3</strong><span>ICU Beds</span></div>
+          <div><strong>7</strong><span>General</span></div>
+          <div><strong>5</strong><span>Observ.</span></div>
+        </div>
+        <p class="equip">Oxygen: 6 | Ventilators: 3</p>
+      </div>
+      <div class="card">
+        <span class="type-tag">Private hospital</span>
+        <h3>Niramaya Hospital</h3>
+        <div class="stats">
+          <div><strong>6</strong><span>ICU Beds</span></div>
+          <div><strong>0</strong><span>General</span></div>
+          <div><strong>5</strong><span>Observ.</span></div>
+        </div>
+        <p class="equip">Oxygen: 2 | Ventilators: 10</p>
+      </div>
+      <div class="card">
+        <span class="type-tag">General Hospital </span>
+        <h3>Prabhakar Malharrao Memorial Hospital </h3>
+        <div class="stats">
+          <div><strong>3</strong><span>ICU Beds</span></div>
+          <div><strong>13</strong><span>General</span></div>
+          <div><strong>10</strong><span>Observ.</span></div>
+        </div>
+        <p class="equip">Oxygen: 7 | Ventilators: 5</p>
+      </div>
+    </div>
+    <h2>Patient Allocations (22 Total)</h2>
+    <table>
+      <tr><th>ID</th><th>Patient Name</th><th>Condition</th><th>Severity</th><th>Hospital</th><th>Status</th></tr>
+      <tr>
+        <td>#1</td>
+        <td>Avanish Kumbhare</td>
+        <td>Deep Fracture / Heavy Bleeding</td>
+        <td><span class="badge serious">7 / 10</span></td>
+        <td>Niramaya Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#2</td>
+        <td>Aarav Sharma</td>
+        <td>Deep Fracture / Heavy Bleeding</td>
+        <td><span class="badge serious">7 / 10</span></td>
+        <td>Niramaya Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#3</td>
+        <td>Ramdas Thakur</td>
+        <td>Minor Cuts / Sprain</td>
+        <td><span class="badge mild">2 / 10</span></td>
+        <td>Niramaya Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#4</td>
+        <td>Mitali Bhanukumar</td>
+        <td>Severe Asthma / Poisoning</td>
+        <td><span class="badge serious">6 / 10</span></td>
+        <td>Niramaya Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#5</td>
+        <td>Chatur Das</td>
+        <td>Minor Cuts / Sprain</td>
+        <td><span class="badge mild">2 / 10</span></td>
+        <td>Niramaya Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#6</td>
+        <td>Mohan Tingle </td>
+        <td>High Fever / Dehydration</td>
+        <td><span class="badge moderate">4 / 10</span></td>
+        <td>Niramaya Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#7</td>
+        <td>Shubha Kulkarni</td>
+        <td>Severe Asthma / Poisoning</td>
+        <td><span class="badge serious">6 / 10</span></td>
+        <td>Niramaya Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#8</td>
+        <td>Siddhesh More</td>
+        <td>Severe Asthma / Poisoning</td>
+        <td><span class="badge serious">6 / 10</span></td>
+        <td>Niramaya Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#9</td>
+        <td>Anjali Mathur</td>
+        <td>Severe Asthma / Poisoning</td>
+        <td><span class="badge serious">6 / 10</span></td>
+        <td>Niramaya Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#10</td>
+        <td>Riya Dongre</td>
+        <td>Minor Cuts / Sprain</td>
+        <td><span class="badge mild">2 / 10</span></td>
+        <td>Niramaya Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#11</td>
+        <td>Manjula Shankar </td>
+        <td>Cardiac / Breathing Failure</td>
+        <td><span class="badge critical">10 / 10</span></td>
+        <td>Yashwantrao Chavan Memorial Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#12</td>
+        <td>Ishwar Mahadev Khare </td>
+        <td>Severe Trauma / Head Injury</td>
+        <td><span class="badge critical">9 / 10</span></td>
+        <td>Yashwantrao Chavan Memorial Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#13</td>
+        <td>Krishna Iyer </td>
+        <td>Deep Fracture / Heavy Bleeding</td>
+        <td><span class="badge serious">7 / 10</span></td>
+        <td>PCMC Bhosari Hospital, Bhosari</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#14</td>
+        <td>Jethalal Champaklal Gada </td>
+        <td>Severe Asthma / Poisoning</td>
+        <td><span class="badge serious">6 / 10</span></td>
+        <td>PCMC Bhosari Hospital, Bhosari</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#15</td>
+        <td>Atmaram Tukaram Bhide </td>
+        <td>Cardiac / Breathing Failure</td>
+        <td><span class="badge critical">10 / 10</span></td>
+        <td>Yashwantrao Chavan Memorial Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#16</td>
+        <td>Anupama </td>
+        <td>High Fever / Dehydration</td>
+        <td><span class="badge moderate">4 / 10</span></td>
+        <td>PCMC Bhosari Hospital, Bhosari</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#17</td>
+        <td>Hamza Ali Mazari </td>
+        <td>Deep Fracture / Heavy Bleeding</td>
+        <td><span class="badge serious">7 / 10</span></td>
+        <td>PCMC Bhosari Hospital, Bhosari</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#18</td>
+        <td>Rehman Dakait Baloch </td>
+        <td>Severe Trauma / Head Injury</td>
+        <td><span class="badge critical">9 / 10</span></td>
+        <td>Yashwantrao Chavan Memorial Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#19</td>
+        <td>Indravarma </td>
+        <td>Deep Fracture / Heavy Bleeding</td>
+        <td><span class="badge serious">7 / 10</span></td>
+        <td>PCMC Bhosari Hospital, Bhosari</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#20</td>
+        <td>Samir Chougule </td>
+        <td>Minor Cuts / Sprain</td>
+        <td><span class="badge mild">2 / 10</span></td>
+        <td>Niramaya Hospital</td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#21</td>
+        <td>Daya Gada </td>
+        <td>Asthama</td>
+        <td><span class="badge moderate">5 / 10</span></td>
+        <td>Prabhakar Malharrao Memorial Hospital </td>
+        <td class="status-in">Admitted</td>
+      </tr>
+      <tr>
+        <td>#22</td>
+        <td>Sheru Bhai</td>
+        <td>High Fever / Dehydration</td>
+        <td><span class="badge moderate">4 / 10</span></td>
+        <td>Prabhakar Malharrao Memorial Hospital </td>
+        <td class="status-in">Admitted</td>
+      </tr>
+    </table>
+  </section>
+</body>
+</html>
